@@ -6,6 +6,8 @@ Vervang de drie regels met `VUL AAN` door echte personages, en vul de tabel verd
 
 | Naam | Rol | Eerste verschijning |
 |---|---|---|
-| VUL AAN | VUL AAN | VUL AAN |
-| VUL AAN | VUL AAN | VUL AAN |
-| VUL AAN | VUL AAN | VUL AAN |
+| Micheal Scott | Manager | 1ste minuut van show |
+| Jim Halpert | Kantoor Medewerker | 1 Eerste aflevering |
+| Pam Beesly | Onthaal Medewerker | 10minuten later in de film |
+| Dwight Schrute | SalesMan | Dwight verschijnt in de eerste aflevering |
+| Jan Levinson | President Sales Supervisor | verschrijnt via telefoon  |
