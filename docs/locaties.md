@@ -8,14 +8,14 @@ Vervang de voorbeelden hieronder door **minstens drie** locaties uit je eigen un
 
 VUL AAN: waar ligt deze plek, wie komt er, en waarom is ze belangrijk voor het verhaal?
 
-## The office
+## Dunder Mifflin Scranton
 
-Dit is waar 
+Het kantoor van Dunder Mifflin ligt in Scranton, Pennsylvania. Hier werken Michael Scott, Jim Halpert, Pam Beesly, Dwight Schrute en de andere werknemers. Deze locatie is het belangrijkste decor van de serie, omdat bijna alle gebeurtenissen en relaties zich hier afspelen.
 
-## VUL AAN
+## Schrute Farms
 
-VUL AAN
+Schrute Farms ligt buiten Scranton en is eigendom van Dwight Schrute en zijn familie. Het is een bietenboerderij die ook als bed & breakfast wordt gebruikt. Deze locatie is belangrijk omdat ze meer inzicht geeft in Dwights persoonlijke leven en afkomst.
 
-## VUL AAN
+## Poor Richard's Pub
 
-VUL AAN
+Poor Richard's Pub is een lokaal café in Scranton waar de werknemers regelmatig samenkomen na het werk. Hier vinden veel informele gesprekken en grappige situaties plaats. De locatie is belangrijk omdat de collega’s hier buiten het kantoor met elkaar omgaan.
